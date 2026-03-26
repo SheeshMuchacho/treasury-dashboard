@@ -1,0 +1,5402 @@
+[
+  {
+    "id": "ledg_2000",
+    "date": "2025-02-01",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 19273.2,
+    "reference": "REF-1631",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2001",
+    "date": "2025-01-20",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 11269.95,
+    "reference": "REF-0721",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2002",
+    "date": "2025-01-11",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 918.35,
+    "reference": "REF-3763",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2003",
+    "date": "2025-01-06",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 406.48,
+    "reference": "REF-5459",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2004",
+    "date": "2025-01-03",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 12655.69,
+    "reference": "REF-9174",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2005",
+    "date": "2025-02-05",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 2252.95,
+    "reference": "REF-8431",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2006",
+    "date": "2025-01-21",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 2526.88,
+    "reference": "REF-3315",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2007",
+    "date": "2025-01-20",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 15239.92,
+    "reference": "REF-9403",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2008",
+    "date": "2025-01-28",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 16460.82,
+    "reference": "REF-2844",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2009",
+    "date": "2025-01-11",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 13650.77,
+    "reference": "REF-0660",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2010",
+    "date": "2025-01-14",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 13381.15,
+    "reference": "REF-4469",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2011",
+    "date": "2025-01-01",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 12101.36,
+    "reference": "REF-2650",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2012",
+    "date": "2025-01-19",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 5118.59,
+    "reference": "REF-6187",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2013",
+    "date": "2025-01-24",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 18809.99,
+    "reference": "REF-2088",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2014",
+    "date": "2025-01-06",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 15943.51,
+    "reference": "REF-5080",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2015",
+    "date": "2025-02-09",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 10259.16,
+    "reference": "REF-3526",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2016",
+    "date": "2025-01-24",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 284.75,
+    "reference": "REF-7764",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2017",
+    "date": "2025-02-05",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 7698.53,
+    "reference": "REF-3742",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2018",
+    "date": "2025-01-13",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 12430.94,
+    "reference": "REF-2576",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2019",
+    "date": "2025-01-31",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 418.51,
+    "reference": "REF-1780",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2020",
+    "date": "2025-01-05",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 17464.1,
+    "reference": "REF-3485",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2021",
+    "date": "2025-01-12",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 6269.18,
+    "reference": "REF-1924",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2022",
+    "date": "2025-01-13",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 9225.65,
+    "reference": "REF-1001",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2023",
+    "date": "2025-01-17",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 9197.53,
+    "reference": "REF-2103",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2024",
+    "date": "2025-02-09",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 6721.37,
+    "reference": "REF-6596",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2025",
+    "date": "2025-01-12",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 7949.69,
+    "reference": "REF-6604",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2026",
+    "date": "2025-01-19",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 1066.56,
+    "reference": "REF-4129",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2027",
+    "date": "2025-02-06",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 10360.3,
+    "reference": "REF-1803",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2028",
+    "date": "2025-01-01",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 11404.12,
+    "reference": "REF-9388",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2029",
+    "date": "2025-01-28",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 8333.69,
+    "reference": "REF-7778",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2030",
+    "date": "2025-01-13",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 2284.62,
+    "reference": "REF-8875",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2031",
+    "date": "2025-01-07",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 8857.29,
+    "reference": "REF-7708",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2032",
+    "date": "2025-01-29",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 13569.01,
+    "reference": "REF-1810",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2033",
+    "date": "2025-02-08",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 6442.64,
+    "reference": "REF-2497",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2034",
+    "date": "2025-01-03",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 12225.06,
+    "reference": "REF-9072",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2035",
+    "date": "2025-01-10",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 16910.67,
+    "reference": "REF-6586",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2036",
+    "date": "2025-01-27",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 9940.86,
+    "reference": "REF-9848",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2037",
+    "date": "2025-01-08",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 12650.17,
+    "reference": "REF-6482",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2038",
+    "date": "2025-01-02",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 7960.47,
+    "reference": "REF-4456",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2039",
+    "date": "2025-02-04",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 15108.51,
+    "reference": "REF-1664",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2040",
+    "date": "2025-01-03",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 16991.2,
+    "reference": "REF-4377",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2041",
+    "date": "2025-02-09",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 18453.19,
+    "reference": "REF-1526",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2042",
+    "date": "2025-01-02",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 16457.19,
+    "reference": "REF-4867",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2043",
+    "date": "2025-02-01",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 8458.47,
+    "reference": "REF-6912",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2044",
+    "date": "2025-01-15",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 10467.52,
+    "reference": "REF-0342",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2045",
+    "date": "2025-01-26",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 795.2,
+    "reference": "REF-0898",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2046",
+    "date": "2025-01-17",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 16227.33,
+    "reference": "REF-3800",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2047",
+    "date": "2025-02-09",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 2895.74,
+    "reference": "REF-3762",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2048",
+    "date": "2025-01-11",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 5635.2,
+    "reference": "REF-1403",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2049",
+    "date": "2025-01-05",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 8107.51,
+    "reference": "REF-6949",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2050",
+    "date": "2025-01-26",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 13388.32,
+    "reference": "REF-1399",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2051",
+    "date": "2025-02-06",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 3392.59,
+    "reference": "REF-2581",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2052",
+    "date": "2025-01-19",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 6386.09,
+    "reference": "REF-6797",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2053",
+    "date": "2025-01-08",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 12344.98,
+    "reference": "REF-0222",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2054",
+    "date": "2025-01-21",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 9193.93,
+    "reference": "REF-0592",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2055",
+    "date": "2025-01-26",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 10031.41,
+    "reference": "REF-6859",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2056",
+    "date": "2025-02-04",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 4163.42,
+    "reference": "REF-5970",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2057",
+    "date": "2025-01-09",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 16754.61,
+    "reference": "REF-0893",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2058",
+    "date": "2025-01-17",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 6310.28,
+    "reference": "REF-6203",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2059",
+    "date": "2025-01-16",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 9557.1,
+    "reference": "REF-9022",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2060",
+    "date": "2025-01-01",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 14923.8,
+    "reference": "REF-3053",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2061",
+    "date": "2025-01-08",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 8726.56,
+    "reference": "REF-1730",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2062",
+    "date": "2025-01-04",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 7982.24,
+    "reference": "REF-5676",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2063",
+    "date": "2025-01-26",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 11258.24,
+    "reference": "REF-6451",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2064",
+    "date": "2025-01-08",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 3822.12,
+    "reference": "REF-2197",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2065",
+    "date": "2025-01-05",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 6194.32,
+    "reference": "REF-8615",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2066",
+    "date": "2025-01-30",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 6169.12,
+    "reference": "REF-7292",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2067",
+    "date": "2025-02-05",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 10778.71,
+    "reference": "REF-8407",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2068",
+    "date": "2025-01-10",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 8212.07,
+    "reference": "REF-5342",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2069",
+    "date": "2025-02-04",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 11720.3,
+    "reference": "REF-3974",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2070",
+    "date": "2025-01-15",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 16149.82,
+    "reference": "REF-2457",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2071",
+    "date": "2025-01-23",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 12335.06,
+    "reference": "REF-6868",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2072",
+    "date": "2025-01-01",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 235.83,
+    "reference": "REF-2967",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2073",
+    "date": "2025-01-27",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 15304.4,
+    "reference": "REF-2901",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2074",
+    "date": "2025-01-24",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 16187.54,
+    "reference": "REF-0413",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2075",
+    "date": "2025-01-19",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 14538.23,
+    "reference": "REF-4995",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2076",
+    "date": "2025-01-13",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 7711.68,
+    "reference": "REF-2542",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2077",
+    "date": "2025-01-26",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 13110.71,
+    "reference": "REF-9333",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2078",
+    "date": "2025-02-07",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 15481.97,
+    "reference": "REF-0087",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2079",
+    "date": "2025-01-16",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 5655.03,
+    "reference": "REF-2550",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2080",
+    "date": "2025-01-18",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 16430.45,
+    "reference": "REF-2471",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2081",
+    "date": "2025-02-04",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 10924.38,
+    "reference": "REF-4877",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2082",
+    "date": "2025-02-02",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 14209.22,
+    "reference": "REF-2124",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2083",
+    "date": "2025-02-08",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 11963.16,
+    "reference": "REF-3103",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2084",
+    "date": "2025-01-03",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 7652.58,
+    "reference": "REF-9663",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2085",
+    "date": "2025-02-05",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 4621.16,
+    "reference": "REF-7081",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2086",
+    "date": "2025-02-03",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 3104.86,
+    "reference": "REF-0880",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2087",
+    "date": "2025-01-06",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 9474.47,
+    "reference": "REF-7306",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2088",
+    "date": "2025-01-24",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 18724.43,
+    "reference": "REF-0153",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2089",
+    "date": "2025-01-01",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 4823.69,
+    "reference": "REF-7703",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2090",
+    "date": "2025-01-03",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 14512.4,
+    "reference": "REF-9263",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2091",
+    "date": "2025-01-08",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 3264.39,
+    "reference": "REF-3716",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2092",
+    "date": "2025-01-05",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 2112.8,
+    "reference": "REF-9212",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2093",
+    "date": "2025-02-10",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 16490.59,
+    "reference": "REF-8065",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2094",
+    "date": "2025-01-31",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 14492.53,
+    "reference": "REF-9078",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2095",
+    "date": "2025-01-02",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 5253.36,
+    "reference": "REF-6803",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2096",
+    "date": "2025-02-02",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 9098.65,
+    "reference": "REF-2717",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2097",
+    "date": "2025-01-27",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 17372.66,
+    "reference": "REF-4289",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2098",
+    "date": "2025-02-09",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 6057.61,
+    "reference": "REF-2640",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2099",
+    "date": "2025-01-31",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 9768.27,
+    "reference": "REF-1345",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2100",
+    "date": "2025-02-05",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 16170.35,
+    "reference": "REF-7773",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2101",
+    "date": "2025-01-13",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 10973.31,
+    "reference": "REF-1395",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2102",
+    "date": "2025-01-24",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 8061.47,
+    "reference": "REF-2956",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2103",
+    "date": "2025-01-04",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 2219.4,
+    "reference": "REF-5179",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2104",
+    "date": "2025-01-19",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 16409.66,
+    "reference": "REF-8752",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2105",
+    "date": "2025-01-03",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 6309.51,
+    "reference": "REF-6012",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2106",
+    "date": "2025-01-30",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 18933.72,
+    "reference": "REF-5086",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2107",
+    "date": "2025-01-16",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 2184.22,
+    "reference": "REF-0651",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2108",
+    "date": "2025-01-02",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 16214.19,
+    "reference": "REF-9538",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2109",
+    "date": "2025-01-26",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 2206.85,
+    "reference": "REF-4462",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2110",
+    "date": "2025-01-11",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 14149.85,
+    "reference": "REF-5873",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2111",
+    "date": "2025-01-31",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 12999.61,
+    "reference": "REF-3198",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2112",
+    "date": "2025-02-05",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 265.96,
+    "reference": "REF-3779",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2113",
+    "date": "2025-01-12",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 8958.63,
+    "reference": "REF-3427",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2114",
+    "date": "2025-02-03",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 10330.22,
+    "reference": "REF-0922",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2115",
+    "date": "2025-02-09",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 12987.05,
+    "reference": "REF-6220",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2116",
+    "date": "2025-02-01",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 10020.12,
+    "reference": "REF-0222",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2117",
+    "date": "2025-01-04",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 11124.56,
+    "reference": "REF-2832",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2118",
+    "date": "2025-01-05",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 1130.8,
+    "reference": "REF-1424",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2119",
+    "date": "2025-01-19",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 8700.63,
+    "reference": "REF-0663",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2120",
+    "date": "2025-02-02",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 2994.07,
+    "reference": "REF-4707",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2121",
+    "date": "2025-01-24",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 11740.59,
+    "reference": "REF-2085",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2122",
+    "date": "2025-02-10",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 13518.07,
+    "reference": "REF-5542",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2123",
+    "date": "2025-01-12",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 5213.76,
+    "reference": "REF-6203",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2124",
+    "date": "2025-01-01",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 14997.03,
+    "reference": "REF-5346",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2125",
+    "date": "2025-01-31",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 11048.2,
+    "reference": "REF-7464",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2126",
+    "date": "2025-02-09",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 18516.82,
+    "reference": "REF-6771",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2127",
+    "date": "2025-01-14",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 4912.07,
+    "reference": "REF-9089",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2128",
+    "date": "2025-02-10",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 14348.88,
+    "reference": "REF-9371",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2129",
+    "date": "2025-01-15",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 8602.67,
+    "reference": "REF-9246",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2130",
+    "date": "2025-01-02",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 1288.73,
+    "reference": "REF-2841",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2131",
+    "date": "2025-01-11",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 11670.62,
+    "reference": "REF-7924",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2132",
+    "date": "2025-01-15",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 1115.94,
+    "reference": "REF-0950",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2133",
+    "date": "2025-01-18",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 5890.56,
+    "reference": "REF-5262",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2134",
+    "date": "2025-01-16",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 2441.29,
+    "reference": "REF-1248",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2135",
+    "date": "2025-02-06",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 19430.71,
+    "reference": "REF-0003",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2136",
+    "date": "2025-01-27",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 17320.33,
+    "reference": "REF-7360",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2137",
+    "date": "2025-01-01",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 2008.97,
+    "reference": "REF-0404",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2138",
+    "date": "2025-01-12",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 19244.08,
+    "reference": "REF-7976",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2139",
+    "date": "2025-02-08",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 14944.82,
+    "reference": "REF-8275",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2140",
+    "date": "2025-01-20",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 10647.7,
+    "reference": "REF-1473",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2141",
+    "date": "2025-01-15",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 14108.42,
+    "reference": "REF-7390",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2142",
+    "date": "2025-01-30",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 18125.45,
+    "reference": "REF-7462",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2143",
+    "date": "2025-01-03",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 16187.38,
+    "reference": "REF-7684",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2144",
+    "date": "2025-02-06",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 2295.93,
+    "reference": "REF-2855",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2145",
+    "date": "2025-02-02",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 14726.76,
+    "reference": "REF-2866",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2146",
+    "date": "2025-01-05",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 4921.91,
+    "reference": "REF-3504",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2147",
+    "date": "2025-01-28",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 6786.24,
+    "reference": "REF-2332",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2148",
+    "date": "2025-01-13",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 10002.38,
+    "reference": "REF-7686",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2149",
+    "date": "2025-01-20",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 16574.52,
+    "reference": "REF-4937",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2150",
+    "date": "2025-02-09",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 8094.64,
+    "reference": "REF-1155",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2151",
+    "date": "2025-01-25",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 10245.94,
+    "reference": "REF-5732",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2152",
+    "date": "2025-01-21",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 8981.72,
+    "reference": "REF-0407",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2153",
+    "date": "2025-01-24",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 14803.21,
+    "reference": "REF-1096",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2154",
+    "date": "2025-01-26",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 3307.46,
+    "reference": "REF-3906",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2155",
+    "date": "2025-01-04",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 17337.66,
+    "reference": "REF-1720",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2156",
+    "date": "2025-01-29",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 10549.06,
+    "reference": "REF-9573",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2157",
+    "date": "2025-01-07",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 3255.67,
+    "reference": "REF-6356",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2158",
+    "date": "2025-01-11",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 4118.97,
+    "reference": "REF-6637",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2159",
+    "date": "2025-01-18",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 8619.51,
+    "reference": "REF-7591",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2160",
+    "date": "2025-01-24",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 9017.08,
+    "reference": "REF-0503",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2161",
+    "date": "2025-01-14",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 15750.73,
+    "reference": "REF-6337",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2162",
+    "date": "2025-01-07",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 14909.63,
+    "reference": "REF-4056",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2163",
+    "date": "2025-02-07",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 7593.72,
+    "reference": "REF-3372",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2164",
+    "date": "2025-01-27",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 7579.49,
+    "reference": "REF-7776",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2165",
+    "date": "2025-02-08",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 19806.47,
+    "reference": "REF-3184",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2166",
+    "date": "2025-02-07",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 1232.12,
+    "reference": "REF-3032",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2167",
+    "date": "2025-01-12",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 329.72,
+    "reference": "REF-8030",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2168",
+    "date": "2025-01-04",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 13935.0,
+    "reference": "REF-6294",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2169",
+    "date": "2025-01-17",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 19023.31,
+    "reference": "REF-9931",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2170",
+    "date": "2025-01-27",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 8251.31,
+    "reference": "REF-9724",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2171",
+    "date": "2025-01-30",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 1726.51,
+    "reference": "REF-1689",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2172",
+    "date": "2025-01-19",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 5517.68,
+    "reference": "REF-2879",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2173",
+    "date": "2025-01-30",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 5916.23,
+    "reference": "REF-8069",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2174",
+    "date": "2025-02-02",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 2554.24,
+    "reference": "REF-6541",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2175",
+    "date": "2025-01-20",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 7661.4,
+    "reference": "REF-3284",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2176",
+    "date": "2025-01-02",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 19257.68,
+    "reference": "REF-3643",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2177",
+    "date": "2025-01-31",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 1077.94,
+    "reference": "REF-0962",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2178",
+    "date": "2025-01-12",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 7719.97,
+    "reference": "REF-5518",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2179",
+    "date": "2025-01-27",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 11259.88,
+    "reference": "REF-9111",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2180",
+    "date": "2025-01-18",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 14018.95,
+    "reference": "REF-4423",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2181",
+    "date": "2025-02-05",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 508.06,
+    "reference": "REF-9471",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2182",
+    "date": "2025-02-07",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 18146.1,
+    "reference": "REF-5519",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2183",
+    "date": "2025-01-09",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 17688.27,
+    "reference": "REF-6326",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2184",
+    "date": "2025-01-28",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 7843.71,
+    "reference": "REF-2089",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2185",
+    "date": "2025-01-15",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 15199.92,
+    "reference": "REF-9374",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2186",
+    "date": "2025-01-13",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 5138.12,
+    "reference": "REF-8699",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2187",
+    "date": "2025-01-18",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 11806.6,
+    "reference": "REF-1801",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2188",
+    "date": "2025-01-10",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 10266.14,
+    "reference": "REF-2577",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2189",
+    "date": "2025-01-29",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 18678.3,
+    "reference": "REF-7036",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2190",
+    "date": "2025-02-10",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 18544.09,
+    "reference": "REF-2005",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2191",
+    "date": "2025-01-20",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 1988.0,
+    "reference": "REF-3440",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2192",
+    "date": "2025-01-01",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 18145.05,
+    "reference": "REF-4421",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2193",
+    "date": "2025-01-02",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 5178.83,
+    "reference": "REF-7361",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2194",
+    "date": "2025-01-13",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 337.46,
+    "reference": "REF-8145",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2195",
+    "date": "2025-01-26",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 7499.76,
+    "reference": "REF-8082",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2196",
+    "date": "2025-01-05",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 727.02,
+    "reference": "REF-1458",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2197",
+    "date": "2025-01-12",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 9278.28,
+    "reference": "REF-6167",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2198",
+    "date": "2025-02-06",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 14668.4,
+    "reference": "REF-3004",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2199",
+    "date": "2025-02-01",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 12985.86,
+    "reference": "REF-3690",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2200",
+    "date": "2025-01-19",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 13379.91,
+    "reference": "REF-1962",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2201",
+    "date": "2025-02-03",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 4785.34,
+    "reference": "REF-7062",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2202",
+    "date": "2025-02-05",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 9303.74,
+    "reference": "REF-2042",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2203",
+    "date": "2025-02-04",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 13134.47,
+    "reference": "REF-5336",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2204",
+    "date": "2025-02-04",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 18408.2,
+    "reference": "REF-6800",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2205",
+    "date": "2025-01-25",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 1047.71,
+    "reference": "REF-4619",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2206",
+    "date": "2025-01-12",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 1391.97,
+    "reference": "REF-3593",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2207",
+    "date": "2025-01-05",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 15140.49,
+    "reference": "REF-0796",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2208",
+    "date": "2025-01-12",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 15314.82,
+    "reference": "REF-1709",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2209",
+    "date": "2025-01-10",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 9533.74,
+    "reference": "REF-1386",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2210",
+    "date": "2025-02-04",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 17265.52,
+    "reference": "REF-9012",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2211",
+    "date": "2025-02-08",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 3773.79,
+    "reference": "REF-4275",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2212",
+    "date": "2025-01-01",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 6166.21,
+    "reference": "REF-6128",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2213",
+    "date": "2025-01-09",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 16072.65,
+    "reference": "REF-6502",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2214",
+    "date": "2025-01-02",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 10220.82,
+    "reference": "REF-8461",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2215",
+    "date": "2025-01-30",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 19144.27,
+    "reference": "REF-8069",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2216",
+    "date": "2025-02-06",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 6605.11,
+    "reference": "REF-3244",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2217",
+    "date": "2025-01-10",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 19956.2,
+    "reference": "REF-5164",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2218",
+    "date": "2025-01-21",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 15084.28,
+    "reference": "REF-7873",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2219",
+    "date": "2025-01-30",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 3105.23,
+    "reference": "REF-4446",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2220",
+    "date": "2025-01-24",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 9476.25,
+    "reference": "REF-8991",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2221",
+    "date": "2025-01-04",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 8887.69,
+    "reference": "REF-6756",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2222",
+    "date": "2025-01-18",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 15887.46,
+    "reference": "REF-9483",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2223",
+    "date": "2025-01-11",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 6404.83,
+    "reference": "REF-3891",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2224",
+    "date": "2025-02-02",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 2467.28,
+    "reference": "REF-0357",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2225",
+    "date": "2025-01-19",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 9545.08,
+    "reference": "REF-4562",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2226",
+    "date": "2025-02-05",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 2876.06,
+    "reference": "REF-1508",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2227",
+    "date": "2025-02-06",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 8399.72,
+    "reference": "REF-1262",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2228",
+    "date": "2025-01-20",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 4115.79,
+    "reference": "REF-6391",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2229",
+    "date": "2025-01-28",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 9405.26,
+    "reference": "REF-8830",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2230",
+    "date": "2025-02-09",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 19215.07,
+    "reference": "REF-6347",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2231",
+    "date": "2025-01-13",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 15928.75,
+    "reference": "REF-9656",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2232",
+    "date": "2025-01-01",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 16667.3,
+    "reference": "REF-6033",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2233",
+    "date": "2025-01-01",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 6952.54,
+    "reference": "REF-7806",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2234",
+    "date": "2025-02-01",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 7732.34,
+    "reference": "REF-2269",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2235",
+    "date": "2025-01-09",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 11289.39,
+    "reference": "REF-1107",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2236",
+    "date": "2025-01-26",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 18070.88,
+    "reference": "REF-7094",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2237",
+    "date": "2025-01-09",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 16397.66,
+    "reference": "REF-9048",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2238",
+    "date": "2025-02-01",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 8770.55,
+    "reference": "REF-8921",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2239",
+    "date": "2025-01-29",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 7529.86,
+    "reference": "REF-1919",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2240",
+    "date": "2025-01-09",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 1666.25,
+    "reference": "REF-4907",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2241",
+    "date": "2025-01-14",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 799.99,
+    "reference": "REF-6311",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2242",
+    "date": "2025-01-02",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 2700.15,
+    "reference": "REF-2738",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2243",
+    "date": "2025-01-29",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 8924.22,
+    "reference": "REF-9415",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2244",
+    "date": "2025-01-01",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 3276.49,
+    "reference": "REF-3897",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2245",
+    "date": "2025-01-07",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 5632.94,
+    "reference": "REF-1006",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2246",
+    "date": "2025-01-02",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 13928.25,
+    "reference": "REF-7258",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2247",
+    "date": "2025-01-30",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 18306.64,
+    "reference": "REF-0137",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2248",
+    "date": "2025-02-02",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 9640.58,
+    "reference": "REF-1481",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2249",
+    "date": "2025-01-02",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 12873.23,
+    "reference": "REF-5836",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2250",
+    "date": "2025-01-23",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 7597.24,
+    "reference": "REF-7121",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2251",
+    "date": "2025-01-18",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 9163.33,
+    "reference": "REF-9337",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2252",
+    "date": "2025-02-01",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 14673.95,
+    "reference": "REF-0770",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2253",
+    "date": "2025-01-30",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 7046.85,
+    "reference": "REF-7700",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2254",
+    "date": "2025-01-21",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 6325.44,
+    "reference": "REF-0271",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2255",
+    "date": "2025-01-13",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 18964.31,
+    "reference": "REF-0494",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2256",
+    "date": "2025-01-10",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 12455.92,
+    "reference": "REF-3959",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2257",
+    "date": "2025-01-25",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 17535.34,
+    "reference": "REF-0572",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2258",
+    "date": "2025-01-07",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 9545.77,
+    "reference": "REF-4945",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2259",
+    "date": "2025-01-16",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 11815.17,
+    "reference": "REF-8608",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2260",
+    "date": "2025-01-21",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 19782.5,
+    "reference": "REF-7223",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2261",
+    "date": "2025-01-02",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 5711.09,
+    "reference": "REF-9068",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2262",
+    "date": "2025-01-08",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 16897.73,
+    "reference": "REF-4229",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2263",
+    "date": "2025-02-03",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 6402.05,
+    "reference": "REF-6484",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2264",
+    "date": "2025-01-14",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 17788.23,
+    "reference": "REF-2399",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2265",
+    "date": "2025-02-09",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 18698.3,
+    "reference": "REF-7220",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2266",
+    "date": "2025-02-01",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 18843.5,
+    "reference": "REF-0268",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2267",
+    "date": "2025-02-04",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 14197.78,
+    "reference": "REF-4473",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2268",
+    "date": "2025-02-10",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 3501.17,
+    "reference": "REF-8289",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2269",
+    "date": "2025-02-03",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 8058.75,
+    "reference": "REF-7586",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2270",
+    "date": "2025-01-26",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 18625.46,
+    "reference": "REF-7257",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2271",
+    "date": "2025-01-31",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 18878.42,
+    "reference": "REF-0534",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2272",
+    "date": "2025-01-16",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 615.23,
+    "reference": "REF-8587",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2273",
+    "date": "2025-02-10",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 18159.68,
+    "reference": "REF-9726",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2274",
+    "date": "2025-02-05",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 14227.62,
+    "reference": "REF-8842",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2275",
+    "date": "2025-02-08",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 12863.29,
+    "reference": "REF-7759",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2276",
+    "date": "2025-02-01",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 562.31,
+    "reference": "REF-2271",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2277",
+    "date": "2025-01-28",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 12722.96,
+    "reference": "REF-6084",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2278",
+    "date": "2025-01-17",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 463.37,
+    "reference": "REF-4728",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2279",
+    "date": "2025-01-06",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 11466.6,
+    "reference": "REF-8945",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2280",
+    "date": "2025-01-04",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 14512.87,
+    "reference": "REF-2944",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2281",
+    "date": "2025-01-21",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 12288.68,
+    "reference": "REF-4813",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2282",
+    "date": "2025-01-24",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 4818.01,
+    "reference": "REF-1313",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2283",
+    "date": "2025-01-26",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 17897.02,
+    "reference": "REF-8664",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2284",
+    "date": "2025-01-07",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 14975.94,
+    "reference": "REF-6134",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2285",
+    "date": "2025-02-10",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 3685.71,
+    "reference": "REF-7178",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2286",
+    "date": "2025-02-09",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 14814.48,
+    "reference": "REF-2899",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2287",
+    "date": "2025-02-03",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 13273.5,
+    "reference": "REF-9051",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2288",
+    "date": "2025-02-07",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 1658.81,
+    "reference": "REF-4834",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2289",
+    "date": "2025-01-08",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 13277.56,
+    "reference": "REF-8836",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2290",
+    "date": "2025-01-26",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 3222.89,
+    "reference": "REF-8702",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2291",
+    "date": "2025-01-27",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 11199.15,
+    "reference": "REF-1687",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2292",
+    "date": "2025-02-04",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 7571.83,
+    "reference": "REF-9261",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2293",
+    "date": "2025-02-09",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 6764.18,
+    "reference": "REF-3549",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2294",
+    "date": "2025-01-14",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 2266.37,
+    "reference": "REF-2059",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2295",
+    "date": "2025-02-01",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 16192.3,
+    "reference": "REF-5687",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2296",
+    "date": "2025-01-28",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 14892.42,
+    "reference": "REF-4770",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2297",
+    "date": "2025-02-04",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 11495.4,
+    "reference": "REF-4011",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2298",
+    "date": "2025-02-03",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 18000.4,
+    "reference": "REF-7891",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2299",
+    "date": "2025-01-17",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 9112.21,
+    "reference": "REF-0608",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2300",
+    "date": "2025-01-10",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 16200.09,
+    "reference": "REF-3008",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2301",
+    "date": "2025-02-03",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 18559.72,
+    "reference": "REF-5251",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2302",
+    "date": "2025-02-10",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 14798.18,
+    "reference": "REF-4939",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2303",
+    "date": "2025-01-08",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 13514.34,
+    "reference": "REF-2103",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2304",
+    "date": "2025-01-02",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 974.82,
+    "reference": "REF-7937",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2305",
+    "date": "2025-01-14",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 3673.85,
+    "reference": "REF-0375",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2306",
+    "date": "2025-01-11",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 1086.84,
+    "reference": "REF-0547",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2307",
+    "date": "2025-01-03",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 13803.63,
+    "reference": "REF-1333",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2308",
+    "date": "2025-01-11",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 9274.6,
+    "reference": "REF-7184",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2309",
+    "date": "2025-01-27",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 17330.13,
+    "reference": "REF-9305",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2310",
+    "date": "2025-01-03",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 16917.25,
+    "reference": "REF-2399",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2311",
+    "date": "2025-01-26",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 3872.97,
+    "reference": "REF-9403",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2312",
+    "date": "2025-01-09",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 10465.27,
+    "reference": "REF-9346",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2313",
+    "date": "2025-02-03",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 9281.78,
+    "reference": "REF-9412",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2314",
+    "date": "2025-01-16",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 9551.1,
+    "reference": "REF-2503",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2315",
+    "date": "2025-01-20",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 1732.03,
+    "reference": "REF-5973",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2316",
+    "date": "2025-01-09",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 710.93,
+    "reference": "REF-7357",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2317",
+    "date": "2025-01-30",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 17575.14,
+    "reference": "REF-8172",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2318",
+    "date": "2025-02-09",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 13849.47,
+    "reference": "REF-2007",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2319",
+    "date": "2025-01-17",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 6972.86,
+    "reference": "REF-1810",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2320",
+    "date": "2025-01-24",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 12145.7,
+    "reference": "REF-8545",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2321",
+    "date": "2025-01-31",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 19046.68,
+    "reference": "REF-4975",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2322",
+    "date": "2025-01-29",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 14630.92,
+    "reference": "REF-5151",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2323",
+    "date": "2025-01-10",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 10633.06,
+    "reference": "REF-1425",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2324",
+    "date": "2025-01-18",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 17525.63,
+    "reference": "REF-8159",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2325",
+    "date": "2025-01-04",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 1040.05,
+    "reference": "REF-2453",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2326",
+    "date": "2025-01-15",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 12225.04,
+    "reference": "REF-9596",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2327",
+    "date": "2025-01-03",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 13464.29,
+    "reference": "REF-5702",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2328",
+    "date": "2025-01-06",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 10541.75,
+    "reference": "REF-4375",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2329",
+    "date": "2025-01-19",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 17487.6,
+    "reference": "REF-8986",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2330",
+    "date": "2025-01-29",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 10361.15,
+    "reference": "REF-2490",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2331",
+    "date": "2025-02-03",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 1544.54,
+    "reference": "REF-1064",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2332",
+    "date": "2025-01-12",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 15816.92,
+    "reference": "REF-2804",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2333",
+    "date": "2025-02-05",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 1109.19,
+    "reference": "REF-2116",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2334",
+    "date": "2025-01-28",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 8942.66,
+    "reference": "REF-1515",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2335",
+    "date": "2025-01-07",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 6057.61,
+    "reference": "REF-6244",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2336",
+    "date": "2025-01-04",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 8499.25,
+    "reference": "REF-4158",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2337",
+    "date": "2025-02-02",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 13464.19,
+    "reference": "REF-6043",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2338",
+    "date": "2025-01-07",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 4635.88,
+    "reference": "REF-2017",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2339",
+    "date": "2025-01-14",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 1541.61,
+    "reference": "REF-6074",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2340",
+    "date": "2025-01-22",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 19549.55,
+    "reference": "REF-9801",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2341",
+    "date": "2025-01-19",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 19427.05,
+    "reference": "REF-8552",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2342",
+    "date": "2025-01-19",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 2573.62,
+    "reference": "REF-3646",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2343",
+    "date": "2025-02-09",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 10039.87,
+    "reference": "REF-2665",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2344",
+    "date": "2025-01-14",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 18370.99,
+    "reference": "REF-3279",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2345",
+    "date": "2025-01-26",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 15738.95,
+    "reference": "REF-6240",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2346",
+    "date": "2025-02-03",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 13788.62,
+    "reference": "REF-0712",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2347",
+    "date": "2025-01-31",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 14184.31,
+    "reference": "REF-9331",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2348",
+    "date": "2025-01-18",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 11127.03,
+    "reference": "REF-2954",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2349",
+    "date": "2025-01-19",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 13952.59,
+    "reference": "REF-1725",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2350",
+    "date": "2025-02-04",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 6957.27,
+    "reference": "REF-2002",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2351",
+    "date": "2025-01-04",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 16011.16,
+    "reference": "REF-4985",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2352",
+    "date": "2025-01-06",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 14776.92,
+    "reference": "REF-4649",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2353",
+    "date": "2025-01-12",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 3449.6,
+    "reference": "REF-4513",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2354",
+    "date": "2025-01-10",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 2925.02,
+    "reference": "REF-7305",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2355",
+    "date": "2025-01-03",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 3429.35,
+    "reference": "REF-2386",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2356",
+    "date": "2025-01-01",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 17534.78,
+    "reference": "REF-6052",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2357",
+    "date": "2025-02-04",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 12933.12,
+    "reference": "REF-4099",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2358",
+    "date": "2025-01-02",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 6340.07,
+    "reference": "REF-6225",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2359",
+    "date": "2025-02-04",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 5553.62,
+    "reference": "REF-9349",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2360",
+    "date": "2025-01-27",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 4347.04,
+    "reference": "REF-9037",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2361",
+    "date": "2025-01-15",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 18742.46,
+    "reference": "REF-7267",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2362",
+    "date": "2025-01-12",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 8812.36,
+    "reference": "REF-5402",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2363",
+    "date": "2025-01-16",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 8580.71,
+    "reference": "REF-2243",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2364",
+    "date": "2025-01-27",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 7381.93,
+    "reference": "REF-2905",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2365",
+    "date": "2025-02-05",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 6149.49,
+    "reference": "REF-5394",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2366",
+    "date": "2025-01-07",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 18562.66,
+    "reference": "REF-5193",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2367",
+    "date": "2025-01-25",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 9501.56,
+    "reference": "REF-2400",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2368",
+    "date": "2025-01-22",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 2262.94,
+    "reference": "REF-6700",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2369",
+    "date": "2025-01-07",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 14756.49,
+    "reference": "REF-3667",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2370",
+    "date": "2025-01-09",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 9087.3,
+    "reference": "REF-1331",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2371",
+    "date": "2025-01-06",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 1015.59,
+    "reference": "REF-8668",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2372",
+    "date": "2025-01-26",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 3152.09,
+    "reference": "REF-0730",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2373",
+    "date": "2025-02-09",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 907.66,
+    "reference": "REF-9954",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2374",
+    "date": "2025-01-31",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 13056.64,
+    "reference": "REF-9489",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2375",
+    "date": "2025-02-04",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 10398.96,
+    "reference": "REF-0166",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2376",
+    "date": "2025-02-06",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 4099.66,
+    "reference": "REF-5549",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2377",
+    "date": "2025-01-27",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 8756.55,
+    "reference": "REF-4470",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2378",
+    "date": "2025-01-27",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 8194.25,
+    "reference": "REF-3500",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2379",
+    "date": "2025-01-05",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 13142.04,
+    "reference": "REF-5626",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2380",
+    "date": "2025-01-19",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 13145.52,
+    "reference": "REF-1706",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2381",
+    "date": "2025-02-04",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 2788.15,
+    "reference": "REF-4970",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2382",
+    "date": "2025-01-01",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 9218.51,
+    "reference": "REF-8147",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2383",
+    "date": "2025-01-11",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 7607.19,
+    "reference": "REF-2861",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2384",
+    "date": "2025-02-09",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 811.18,
+    "reference": "REF-2035",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2385",
+    "date": "2025-01-04",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 4337.13,
+    "reference": "REF-3993",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2386",
+    "date": "2025-01-11",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 4313.21,
+    "reference": "REF-8333",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2387",
+    "date": "2025-01-28",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 3819.12,
+    "reference": "REF-0820",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2388",
+    "date": "2025-02-04",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 3701.06,
+    "reference": "REF-4409",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2389",
+    "date": "2025-01-12",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 4527.14,
+    "reference": "REF-0651",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2390",
+    "date": "2025-01-21",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 243.5,
+    "reference": "REF-3254",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2391",
+    "date": "2025-01-14",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 5690.0,
+    "reference": "REF-7497",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2392",
+    "date": "2025-02-07",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 17017.24,
+    "reference": "REF-6265",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2393",
+    "date": "2025-01-06",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 3314.28,
+    "reference": "REF-3842",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2394",
+    "date": "2025-01-15",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 12285.96,
+    "reference": "REF-2483",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2395",
+    "date": "2025-01-28",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 6857.5,
+    "reference": "REF-0847",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2396",
+    "date": "2025-01-27",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 3139.04,
+    "reference": "REF-6259",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2397",
+    "date": "2025-01-02",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 6613.2,
+    "reference": "REF-7949",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2398",
+    "date": "2025-02-03",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 1848.69,
+    "reference": "REF-5073",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2399",
+    "date": "2025-02-05",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 15704.79,
+    "reference": "REF-4754",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2400",
+    "date": "2025-02-03",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 16373.86,
+    "reference": "REF-3236",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2401",
+    "date": "2025-01-14",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 5938.27,
+    "reference": "REF-4849",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2402",
+    "date": "2025-01-27",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 4159.11,
+    "reference": "REF-6526",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2403",
+    "date": "2025-01-15",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 5102.31,
+    "reference": "REF-0392",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2404",
+    "date": "2025-01-23",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 2885.38,
+    "reference": "REF-9288",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2405",
+    "date": "2025-01-29",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 9681.57,
+    "reference": "REF-7060",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2406",
+    "date": "2025-01-03",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 7135.91,
+    "reference": "REF-4888",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2407",
+    "date": "2025-01-29",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 17855.43,
+    "reference": "REF-9168",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2408",
+    "date": "2025-01-18",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 3376.78,
+    "reference": "REF-0959",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2409",
+    "date": "2025-01-25",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 16796.99,
+    "reference": "REF-7558",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2410",
+    "date": "2025-01-11",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 5439.61,
+    "reference": "REF-3536",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2411",
+    "date": "2025-01-21",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 17781.95,
+    "reference": "REF-3072",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2412",
+    "date": "2025-01-01",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 7776.99,
+    "reference": "REF-8994",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2413",
+    "date": "2025-01-22",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 11248.76,
+    "reference": "REF-5173",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2414",
+    "date": "2025-01-23",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 14685.56,
+    "reference": "REF-9332",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2415",
+    "date": "2025-02-07",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 16213.96,
+    "reference": "REF-6812",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2416",
+    "date": "2025-01-05",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 12033.32,
+    "reference": "REF-7935",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2417",
+    "date": "2025-01-31",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 11063.32,
+    "reference": "REF-0670",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2418",
+    "date": "2025-02-07",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 12428.34,
+    "reference": "REF-1803",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2419",
+    "date": "2025-01-29",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 1500.59,
+    "reference": "REF-5419",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2420",
+    "date": "2025-01-24",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 17607.86,
+    "reference": "REF-3312",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2421",
+    "date": "2025-01-26",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 4207.33,
+    "reference": "REF-2036",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2422",
+    "date": "2025-02-01",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 17785.14,
+    "reference": "REF-9771",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2423",
+    "date": "2025-01-17",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 14836.87,
+    "reference": "REF-9115",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2424",
+    "date": "2025-01-20",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 8586.22,
+    "reference": "REF-5718",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2425",
+    "date": "2025-01-16",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 7305.37,
+    "reference": "REF-5412",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2426",
+    "date": "2025-01-30",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 5691.0,
+    "reference": "REF-9464",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2427",
+    "date": "2025-02-05",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 7717.67,
+    "reference": "REF-6604",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2428",
+    "date": "2025-01-09",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 9615.81,
+    "reference": "REF-3782",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2429",
+    "date": "2025-01-19",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 14971.22,
+    "reference": "REF-2414",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2430",
+    "date": "2025-01-16",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 16674.74,
+    "reference": "REF-1477",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2431",
+    "date": "2025-01-04",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 16130.28,
+    "reference": "REF-8234",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2432",
+    "date": "2025-01-22",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 2781.24,
+    "reference": "REF-9243",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2433",
+    "date": "2025-01-12",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 16996.47,
+    "reference": "REF-3137",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2434",
+    "date": "2025-01-14",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 16719.64,
+    "reference": "REF-8326",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2435",
+    "date": "2025-02-07",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 13133.56,
+    "reference": "REF-2203",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2436",
+    "date": "2025-01-06",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 5047.7,
+    "reference": "REF-6779",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2437",
+    "date": "2025-01-08",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 17714.38,
+    "reference": "REF-1762",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2438",
+    "date": "2025-02-03",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 6781.85,
+    "reference": "REF-4926",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2439",
+    "date": "2025-01-01",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 7458.03,
+    "reference": "REF-5751",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2440",
+    "date": "2025-02-04",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 17463.68,
+    "reference": "REF-2270",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2441",
+    "date": "2025-02-10",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 13319.08,
+    "reference": "REF-3725",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2442",
+    "date": "2025-02-04",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 14333.85,
+    "reference": "REF-0483",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2443",
+    "date": "2025-01-12",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 18057.28,
+    "reference": "REF-4446",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2444",
+    "date": "2025-01-20",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 12726.16,
+    "reference": "REF-7371",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2445",
+    "date": "2025-01-07",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 17024.33,
+    "reference": "REF-9575",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2446",
+    "date": "2025-01-22",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 15850.35,
+    "reference": "REF-8565",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2447",
+    "date": "2025-02-09",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 18587.26,
+    "reference": "REF-1839",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2448",
+    "date": "2025-01-21",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 15034.28,
+    "reference": "REF-7826",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2449",
+    "date": "2025-01-10",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 6226.19,
+    "reference": "REF-4455",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2450",
+    "date": "2025-01-03",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 13838.21,
+    "reference": "REF-6184",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2451",
+    "date": "2025-02-09",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 17370.03,
+    "reference": "REF-6069",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2452",
+    "date": "2025-02-05",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 8935.91,
+    "reference": "REF-1535",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2453",
+    "date": "2025-02-08",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 10949.37,
+    "reference": "REF-6707",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2454",
+    "date": "2025-02-08",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 2207.45,
+    "reference": "REF-3599",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2455",
+    "date": "2025-01-11",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 1885.35,
+    "reference": "REF-2093",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2456",
+    "date": "2025-01-17",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 1778.0,
+    "reference": "REF-0807",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2457",
+    "date": "2025-01-24",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 19161.36,
+    "reference": "REF-8552",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2458",
+    "date": "2025-02-10",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 8186.0,
+    "reference": "REF-3688",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2459",
+    "date": "2025-02-10",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 11781.3,
+    "reference": "REF-2759",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2460",
+    "date": "2025-01-20",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 6234.82,
+    "reference": "REF-1310",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2461",
+    "date": "2025-01-15",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 5264.49,
+    "reference": "REF-7586",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2462",
+    "date": "2025-01-10",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 7663.49,
+    "reference": "REF-2848",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2463",
+    "date": "2025-01-21",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 16750.96,
+    "reference": "REF-1241",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2464",
+    "date": "2025-01-12",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 2684.86,
+    "reference": "REF-1423",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2465",
+    "date": "2025-01-13",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 1478.95,
+    "reference": "REF-4448",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2466",
+    "date": "2025-02-07",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 4658.36,
+    "reference": "REF-0570",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2467",
+    "date": "2025-01-21",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 9925.96,
+    "reference": "REF-2571",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2468",
+    "date": "2025-01-27",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 7420.82,
+    "reference": "REF-7097",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2469",
+    "date": "2025-01-13",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 3415.4,
+    "reference": "REF-3479",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2470",
+    "date": "2025-01-11",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 6167.22,
+    "reference": "REF-3829",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2471",
+    "date": "2025-01-17",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 10995.4,
+    "reference": "REF-1941",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2472",
+    "date": "2025-01-29",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 2814.55,
+    "reference": "REF-0302",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2473",
+    "date": "2025-01-30",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 4354.27,
+    "reference": "REF-1918",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2474",
+    "date": "2025-01-21",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 1473.8,
+    "reference": "REF-7433",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2475",
+    "date": "2025-01-06",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 3096.61,
+    "reference": "REF-4953",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2476",
+    "date": "2025-01-30",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 6894.04,
+    "reference": "REF-9175",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2477",
+    "date": "2025-02-06",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 7392.8,
+    "reference": "REF-0900",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2478",
+    "date": "2025-01-31",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 2957.24,
+    "reference": "REF-4894",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2479",
+    "date": "2025-01-30",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 16682.05,
+    "reference": "REF-5512",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2480",
+    "date": "2025-01-25",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 14513.91,
+    "reference": "REF-5867",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2481",
+    "date": "2025-01-17",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 864.75,
+    "reference": "REF-8505",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2482",
+    "date": "2025-01-11",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 7761.76,
+    "reference": "REF-3263",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2483",
+    "date": "2025-02-04",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 12947.14,
+    "reference": "REF-9192",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2484",
+    "date": "2025-01-06",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 10770.3,
+    "reference": "REF-6803",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2485",
+    "date": "2025-01-07",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 8413.62,
+    "reference": "REF-9421",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2486",
+    "date": "2025-02-05",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 2556.17,
+    "reference": "REF-7502",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2487",
+    "date": "2025-01-30",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 9049.54,
+    "reference": "REF-2363",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2488",
+    "date": "2025-01-08",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 434.23,
+    "reference": "REF-9511",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2489",
+    "date": "2025-02-01",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 19673.22,
+    "reference": "REF-5526",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2490",
+    "date": "2025-01-13",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 7781.04,
+    "reference": "REF-5766",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2491",
+    "date": "2025-01-22",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 11235.66,
+    "reference": "REF-0715",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2492",
+    "date": "2025-01-28",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 15705.84,
+    "reference": "REF-3014",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2493",
+    "date": "2025-02-08",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 13864.77,
+    "reference": "REF-6307",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2494",
+    "date": "2025-01-10",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 4819.41,
+    "reference": "REF-0216",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2495",
+    "date": "2025-01-21",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 4191.65,
+    "reference": "REF-3772",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2496",
+    "date": "2025-01-31",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 6454.01,
+    "reference": "REF-6482",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2497",
+    "date": "2025-01-30",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 11354.73,
+    "reference": "REF-6406",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2498",
+    "date": "2025-01-17",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 17989.31,
+    "reference": "REF-3399",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2499",
+    "date": "2025-01-29",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 5035.69,
+    "reference": "REF-5025",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2500",
+    "date": "2025-01-06",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 15477.55,
+    "reference": "REF-8842",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2501",
+    "date": "2025-01-17",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 8219.79,
+    "reference": "REF-6243",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2502",
+    "date": "2025-01-23",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 2396.12,
+    "reference": "REF-6122",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2503",
+    "date": "2025-01-31",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 14525.41,
+    "reference": "REF-7909",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2504",
+    "date": "2025-02-06",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 19007.1,
+    "reference": "REF-6482",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2505",
+    "date": "2025-01-19",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 18061.98,
+    "reference": "REF-4971",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2506",
+    "date": "2025-01-06",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 14946.08,
+    "reference": "REF-9344",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2507",
+    "date": "2025-01-22",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 419.98,
+    "reference": "REF-8620",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2508",
+    "date": "2025-02-01",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 14606.8,
+    "reference": "REF-2738",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2509",
+    "date": "2025-01-03",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 4812.73,
+    "reference": "REF-6049",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2510",
+    "date": "2025-01-01",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 4410.33,
+    "reference": "REF-7641",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2511",
+    "date": "2025-01-09",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 14849.76,
+    "reference": "REF-5042",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2512",
+    "date": "2025-01-20",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 15715.91,
+    "reference": "REF-4294",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2513",
+    "date": "2025-01-26",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 18705.81,
+    "reference": "REF-5981",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2514",
+    "date": "2025-01-12",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 19107.06,
+    "reference": "REF-8260",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2515",
+    "date": "2025-02-10",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 14919.08,
+    "reference": "REF-2744",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2516",
+    "date": "2025-01-04",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 501.43,
+    "reference": "REF-8197",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2517",
+    "date": "2025-01-10",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 14809.98,
+    "reference": "REF-6124",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2518",
+    "date": "2025-02-08",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 5093.8,
+    "reference": "REF-6732",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2519",
+    "date": "2025-01-11",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 16373.66,
+    "reference": "REF-4811",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2520",
+    "date": "2025-02-01",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 6681.62,
+    "reference": "REF-6195",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2521",
+    "date": "2025-01-14",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 7025.65,
+    "reference": "REF-5970",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2522",
+    "date": "2025-01-23",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 15922.47,
+    "reference": "REF-2621",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2523",
+    "date": "2025-01-09",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 2127.74,
+    "reference": "REF-0310",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2524",
+    "date": "2025-01-14",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 13651.33,
+    "reference": "REF-6542",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2525",
+    "date": "2025-02-04",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 17007.26,
+    "reference": "REF-2670",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2526",
+    "date": "2025-01-28",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 10682.93,
+    "reference": "REF-5451",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2527",
+    "date": "2025-01-19",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 558.81,
+    "reference": "REF-9332",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2528",
+    "date": "2025-01-24",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 7558.63,
+    "reference": "REF-9410",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2529",
+    "date": "2025-02-02",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 6078.89,
+    "reference": "REF-1871",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2530",
+    "date": "2025-01-17",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 17522.66,
+    "reference": "REF-7647",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2531",
+    "date": "2025-01-14",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 14605.62,
+    "reference": "REF-0578",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2532",
+    "date": "2025-01-21",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 19384.11,
+    "reference": "REF-2464",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2533",
+    "date": "2025-02-01",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 15471.53,
+    "reference": "REF-3769",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2534",
+    "date": "2025-02-06",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 5910.88,
+    "reference": "REF-6933",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2535",
+    "date": "2025-02-01",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 1545.52,
+    "reference": "REF-1358",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2536",
+    "date": "2025-01-20",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 4355.56,
+    "reference": "REF-0532",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2537",
+    "date": "2025-01-09",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 11795.6,
+    "reference": "REF-7453",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2538",
+    "date": "2025-01-06",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 5036.97,
+    "reference": "REF-8858",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2539",
+    "date": "2025-01-21",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 2220.26,
+    "reference": "REF-8125",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2540",
+    "date": "2025-01-01",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 9384.87,
+    "reference": "REF-6396",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2541",
+    "date": "2025-01-03",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 5592.63,
+    "reference": "REF-4934",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2542",
+    "date": "2025-01-05",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 11178.15,
+    "reference": "REF-5764",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2543",
+    "date": "2025-01-07",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 2836.1,
+    "reference": "REF-9438",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2544",
+    "date": "2025-01-21",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 17348.3,
+    "reference": "REF-7276",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2545",
+    "date": "2025-01-25",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 11588.35,
+    "reference": "REF-0500",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2546",
+    "date": "2025-01-21",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 1429.87,
+    "reference": "REF-8702",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2547",
+    "date": "2025-02-02",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 5182.73,
+    "reference": "REF-4794",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2548",
+    "date": "2025-01-11",
+    "account": "Accounts Receivable",
+    "currency": "LKR",
+    "amount": 6147.46,
+    "reference": "REF-4222",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2549",
+    "date": "2025-01-27",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 17010.98,
+    "reference": "REF-7255",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2550",
+    "date": "2025-02-08",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 4443.69,
+    "reference": "REF-2247",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2551",
+    "date": "2025-01-02",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 14058.58,
+    "reference": "REF-8550",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2552",
+    "date": "2025-01-05",
+    "account": "Accounts Receivable",
+    "currency": "USD",
+    "amount": 1552.89,
+    "reference": "REF-2454",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2553",
+    "date": "2025-01-04",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 11161.1,
+    "reference": "REF-1045",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2554",
+    "date": "2025-01-15",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 19415.33,
+    "reference": "REF-4569",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2555",
+    "date": "2025-01-23",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 15874.77,
+    "reference": "REF-4290",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2556",
+    "date": "2025-01-07",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 221.91,
+    "reference": "REF-5202",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2557",
+    "date": "2025-01-10",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 12836.15,
+    "reference": "REF-7377",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2558",
+    "date": "2025-01-06",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 1042.63,
+    "reference": "REF-9607",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2559",
+    "date": "2025-01-31",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 3738.67,
+    "reference": "REF-5678",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2560",
+    "date": "2025-01-11",
+    "account": "Subscriptions Expense",
+    "currency": "EUR",
+    "amount": 4097.61,
+    "reference": "REF-4846",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2561",
+    "date": "2025-01-26",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 14332.56,
+    "reference": "REF-9075",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2562",
+    "date": "2025-02-01",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 11696.26,
+    "reference": "REF-9167",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2563",
+    "date": "2025-01-10",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 19562.67,
+    "reference": "REF-0951",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2564",
+    "date": "2025-01-12",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 17815.81,
+    "reference": "REF-1589",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2565",
+    "date": "2025-01-13",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 9988.17,
+    "reference": "REF-0113",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2566",
+    "date": "2025-01-01",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 2602.74,
+    "reference": "REF-6781",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2567",
+    "date": "2025-02-05",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 7641.18,
+    "reference": "REF-3292",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2568",
+    "date": "2025-01-23",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 4009.0,
+    "reference": "REF-1681",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2569",
+    "date": "2025-02-09",
+    "account": "Subscriptions Expense",
+    "currency": "GBP",
+    "amount": 7835.19,
+    "reference": "REF-5759",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2570",
+    "date": "2025-02-02",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 4025.81,
+    "reference": "REF-5107",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2571",
+    "date": "2025-01-06",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 2094.08,
+    "reference": "REF-4009",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2572",
+    "date": "2025-01-04",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 2320.89,
+    "reference": "REF-7234",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2573",
+    "date": "2025-01-07",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 1469.91,
+    "reference": "REF-3351",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2574",
+    "date": "2025-01-14",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 16895.64,
+    "reference": "REF-7223",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2575",
+    "date": "2025-02-04",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 9026.44,
+    "reference": "REF-6376",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2576",
+    "date": "2025-02-01",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 14257.4,
+    "reference": "REF-5632",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2577",
+    "date": "2025-01-09",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 17873.7,
+    "reference": "REF-9951",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2578",
+    "date": "2025-01-29",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 15604.27,
+    "reference": "REF-2041",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2579",
+    "date": "2025-01-27",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 4387.29,
+    "reference": "REF-0238",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2580",
+    "date": "2025-02-01",
+    "account": "Accounts Payable",
+    "currency": "GBP",
+    "amount": 3140.12,
+    "reference": "REF-9074",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2581",
+    "date": "2025-01-09",
+    "account": "IT Expenses",
+    "currency": "USD",
+    "amount": 781.69,
+    "reference": "REF-1376",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2582",
+    "date": "2025-01-27",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 14976.58,
+    "reference": "REF-3798",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2583",
+    "date": "2025-02-04",
+    "account": "Accounts Payable",
+    "currency": "USD",
+    "amount": 13586.72,
+    "reference": "REF-4349",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2584",
+    "date": "2025-02-05",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 10314.59,
+    "reference": "REF-1373",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2585",
+    "date": "2025-02-07",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 16191.99,
+    "reference": "REF-8710",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2586",
+    "date": "2025-01-24",
+    "account": "Accounts Receivable",
+    "currency": "GBP",
+    "amount": 3682.46,
+    "reference": "REF-0731",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2587",
+    "date": "2025-02-06",
+    "account": "Subscriptions Expense",
+    "currency": "USD",
+    "amount": 1385.85,
+    "reference": "REF-7617",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2588",
+    "date": "2025-02-04",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 5761.71,
+    "reference": "REF-1568",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2589",
+    "date": "2025-02-06",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 18528.44,
+    "reference": "REF-1417",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2590",
+    "date": "2025-02-02",
+    "account": "IT Expenses",
+    "currency": "EUR",
+    "amount": 14321.06,
+    "reference": "REF-8114",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2591",
+    "date": "2025-01-11",
+    "account": "Accounts Payable",
+    "currency": "LKR",
+    "amount": 6523.34,
+    "reference": "REF-1436",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2592",
+    "date": "2025-01-08",
+    "account": "IT Expenses",
+    "currency": "LKR",
+    "amount": 13626.19,
+    "reference": "REF-2134",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2593",
+    "date": "2025-01-08",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 19578.98,
+    "reference": "REF-5518",
+    "reconciled": false
+  },
+  {
+    "id": "ledg_2594",
+    "date": "2025-01-04",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 17673.44,
+    "reference": "REF-3073",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2595",
+    "date": "2025-01-18",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 19469.3,
+    "reference": "REF-6309",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2596",
+    "date": "2025-01-27",
+    "account": "Accounts Receivable",
+    "currency": "EUR",
+    "amount": 14082.97,
+    "reference": "REF-9185",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2597",
+    "date": "2025-01-05",
+    "account": "Subscriptions Expense",
+    "currency": "LKR",
+    "amount": 15072.45,
+    "reference": "REF-6226",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2598",
+    "date": "2025-01-13",
+    "account": "IT Expenses",
+    "currency": "GBP",
+    "amount": 12550.36,
+    "reference": "REF-3720",
+    "reconciled": true
+  },
+  {
+    "id": "ledg_2599",
+    "date": "2025-01-11",
+    "account": "Accounts Payable",
+    "currency": "EUR",
+    "amount": 5059.58,
+    "reference": "REF-1923",
+    "reconciled": false
+  }
+]
